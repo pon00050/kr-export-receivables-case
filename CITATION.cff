@@ -20,3 +20,8 @@ keywords:
   - UN Comtrade
   - trade-based fraud
   - Korea
+doi: "10.5281/zenodo.24965532"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24965532"
+    description: "Zenodo archive (all versions)"
