@@ -1,0 +1,11 @@
+ratio,numerator_krw_thousand,denominator_krw_thousand,computed_pct,stated_in_filing_pct,agrees
+"receivables transferred / revenue, FY2013",1058056000,1140984801,92.7,,yes
+"receivables transferred / revenue, FY2012",746227000,825132397,90.4,,yes
+"4 largest customers / revenue, FY2013",1016707261,1140984801,89.1,89.1,yes
+"customer A / revenue, FY2013",436765065,1140984801,38.3,38.3,yes
+"customer B / revenue, FY2013",284572771,1140984801,24.9,24.9,yes
+"customer C / revenue, FY2013",246235228,1140984801,21.6,21.6,yes
+"customer D / revenue, FY2013",49134197,1140984801,4.3,4.3,yes
+"2 largest suppliers / purchases, FY2013",943519457,1021988705,92.3,92.3,yes
+"supplier E / purchases, FY2012",646467507,706900223,91.5,91.5,yes
+"3 largest customers / revenue, FY2012",643128000,825132397,77.9,78,yes

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data | Export receivables case: Moneual</title>
+<meta name="description" content="What this repository publishes, what it holds back, and how to recompute every number from the original sources.">
+<link rel="canonical" href="https://pon00050.github.io/kr-export-receivables-case/data.html"><meta property="og:title" content="Data">
+<meta property="og:description" content="What this repository publishes, what it holds back, and how to recompute every number from the original sources."><meta property="og:type" content="article"><meta property="og:url" content="https://pon00050.github.io/kr-export-receivables-case/data.html">
+<meta property="og:image" content="https://pon00050.github.io/kr-export-receivables-case/social-card.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image"><meta name="author" content="Jisoo Yi">
+<link rel="stylesheet" href="style.css"></head>
+<body><header><a class="name" href="index.html">Export receivables case: Moneual</a><nav><a href="index.html">Findings</a><a href="method.html">Method</a><a href="caveats.html">Limits</a><a href="data.html" class=here>Data</a><a href="sources.html">Sources</a><a href="corrections.html">Corrections</a><a href="disclosure.html">Disclosure</a></nav></header>
+<main><h1 id="data">Data</h1>
+<h2 id="what-is-published">What is published</h2>
+<div class="tw"><table><thead><tr><th>file</th><th>what it holds</th></tr></thead><tbody><tr><td><a href="data/dart_figures.csv">dart_figures.csv</a></td><td>every figure quoted from the audited filings: fiscal year, DART receipt number, where in the filing, and the value in thousands of won</td></tr><tr><td><a href="data/ratios.csv">ratios.csv</a></td><td>each ratio, its numerator and denominator, and, where the filing states its own share, that share and whether the two agree</td></tr><tr><td><a href="data/headline.csv">headline.csv</a></td><td>every number quoted on this site and its source</td></tr><tr><td><a href="data/comtrade_queries.csv">comtrade_queries.csv</a></td><td>every UN Comtrade query used: the exact address, the countries, product code, flow and year, and the SHA-256 fingerprint of the response as retrieved on 8 December 2026</td></tr></tbody></table></div>
+<h2 id="what-is-held-back-and-why">What is held back, and why</h2>
+<p>The audited filings themselves are not copied here. Each figure carries the filing's DART receipt number, so you can open the original at dart.fss.or.kr, or re-extract it with the script and your own free OpenDART key.</p>
+<p>Not redistributed here: permission to redistribute UN Comtrade responses was requested from the United Nations Statistics Division on 2026-12-08. The figures quoted on this site are cited from it; each query's address and the fingerprint of its response are listed so you can download it yourself. Only the trade figures quoted on this site are in <code>headline.csv</code>.</p>
+<h2 id="recompute-every-number">Recompute every number</h2>
+<pre><code>python3 code/verify_public.py --fetch</code></pre>
+<p>(On Windows, type <code>python</code> instead of <code>python3</code>.) It downloads each of the 82 queries from UN Comtrade's public preview API, which needs no key, into <code>source_cache/</code>, waits a second between requests, and recomputes every trade figure. An interrupted run resumes where it stopped. Without <code>--fetch</code> it checks the file fingerprints and recomputes every ratio offline.</p>
+<p>To re-extract the filing figures as well, get a free key from <a href="https://opendart.fss.or.kr/">OpenDART</a>, set it in the environment variable <code>OPENDART_KEY</code>, and run with <code>--fetch</code>. The script then downloads the five filings by receipt number and reads each figure again.</p>
+<p>Use of the sources is governed by the <a href="https://comtrade.un.org/en/license-agreement">UN Comtrade terms</a> and OpenDART's terms of use. <code>--from-dir DIR</code> reads Comtrade responses you saved earlier, named <code>q_</code> plus the first 16 hexadecimal characters of the SHA-1 of the query address, plus <code>.json</code>.</p>
+<p>UN Comtrade revises past data and may return rows in a different order, so a fresh download may not match the fingerprints byte for byte. The script compares the figures, not the bytes, and reports how many downloads differ.</p>
+<p class="meta">Last checked 2026-12-08.</p></main>
+<footer>Jisoo Yi, independent researcher. Text and data CC BY 4.0, code MIT.
+Source and history: <a href="https://github.com/pon00050/kr-export-receivables-case">github.com/pon00050/kr-export-receivables-case</a>.
+Fingerprints of every file: <a href="SHA256SUMS.txt">SHA256SUMS.txt</a>.</footer></body></html>

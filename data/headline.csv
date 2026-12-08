@@ -1,0 +1,27 @@
+id,value,unit,source
+revenue_fy2012,825132397,KRW thousand,"DART 20140407000329 income statement, prior-year column"
+receivables_transferred_fy2012,746227000,KRW thousand,DART 20130401001062 notes
+revenue_fy2013,1140984801,KRW thousand,DART 20140407000329 income statement
+receivables_transferred_fy2013,1058056000,KRW thousand,DART 20140407000329 notes
+"ratio: receivables transferred / revenue, FY2013",92.7,percent,computed from dart_figures.csv
+"ratio: receivables transferred / revenue, FY2012",90.4,percent,computed from dart_figures.csv
+"ratio: 4 largest customers / revenue, FY2013",89.1,percent,computed from dart_figures.csv
+"ratio: customer A / revenue, FY2013",38.3,percent,computed from dart_figures.csv
+"ratio: customer B / revenue, FY2013",24.9,percent,computed from dart_figures.csv
+"ratio: customer C / revenue, FY2013",21.6,percent,computed from dart_figures.csv
+"ratio: customer D / revenue, FY2013",4.3,percent,computed from dart_figures.csv
+"ratio: 2 largest suppliers / purchases, FY2013",92.3,percent,computed from dart_figures.csv
+"ratio: supplier E / purchases, FY2012",91.5,percent,computed from dart_figures.csv
+"ratio: 3 largest customers / revenue, FY2012",77.9,percent,computed from dart_figures.csv
+product_sales_fy2008,73673228,KRW thousand,"DART 20100405000321 income statement, prior-year column"
+product_sales_fy2013,1078649557,KRW thousand,DART 20140407000329 income statement
+product sales FY2013 / FY2008,14.6,times,computed from dart_figures.csv
+"Korea->Hong Kong HS 8471, lowest year 2010-2014",119041228.0,USD,"UN Comtrade, Korea as reporter"
+"Korea->Hong Kong HS 8471, highest year 2010-2014",184753665.0,USD,"UN Comtrade, Korea as reporter"
+"Korea->Hong Kong HS 847141/847149/847150, highest single line-year 2010-2014",3118745.0,USD,"UN Comtrade, Korea as reporter"
+"Korea->World HS 8471, lowest year 2010-2014",2987526391.0,USD,"UN Comtrade, Korea as reporter"
+"Korea->World HS 8471, highest year 2010-2014",4064590796.0,USD,"UN Comtrade, Korea as reporter"
+"Hong Kong imports from Korea / Korea exports to Hong Kong, HS 8471, 2010",1.72,ratio,"computed, UN Comtrade both reporters"
+"Hong Kong imports from Korea / Korea exports to Hong Kong, HS 8471, 2014",0.35,ratio,"computed, UN Comtrade both reporters"
+"control: US imports from Korea / Korea exports to US, HS 8471, lowest year 2010-2014",0.78,ratio,"computed, UN Comtrade both reporters"
+"control: US imports from Korea / Korea exports to US, HS 8471, highest year 2010-2014",1.82,ratio,"computed, UN Comtrade both reporters"
