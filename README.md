@@ -25,10 +25,12 @@ free OpenDART key to re-extract the filing figures too. Without `--fetch` it che
 
 ## Related
 
-- [cn-my-crude-mirror](https://github.com/pon00050/cn-my-crude-mirror): China–Malaysia crude oil, a mirror-statistics
-  gap and the controls that make it meaningful.
-- [kr-ir-condensate-closure](https://github.com/pon00050/kr-ir-condensate-closure): how much of South Korea's oil from
-  Iran was condensate.
+- [Virginia By the Books](https://pon00050.github.io/va-by-the-books/): Virginia local-government finances, read the
+  way an accountant reads them.
+- [China–Malaysia crude oil trade gap](https://pon00050.github.io/cn-my-crude-mirror/): a mirror-statistics gap and the
+  controls that make it meaningful.
+- [Korea–Iran condensate](https://pon00050.github.io/kr-ir-condensate-closure/): how much of South Korea's oil from Iran
+  was condensate.
 
 ## This repository
 

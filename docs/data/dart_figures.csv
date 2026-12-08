@@ -12,9 +12,9 @@ fiscal_year,receipt_no,location,item,value_krw_thousand,unit
 2013,20140407000329,"notes: revenue breakdown (상품매출 line, KRW thousand)",merchandise sales (상품매출),50645929,KRW thousand
 2013,20140407000329,notes: concentration of operations (note 26),revenue (매출액),1140984801,KRW thousand
 2012,20140407000329,"notes: concentration of operations (note 26), prior-year column",revenue (매출액),825132397,KRW thousand
-2012,20130401001062,notes: trade receivables,"trade receivables transferred to financial institutions, booked as sales (KRW million x 1000)",746227000,KRW thousand
+2012,20130401001062,notes: trade receivables,"trade receivables transferred to financial institutions, treated as sales of the receivables and removed from the balance sheet (KRW million x 1000)",746227000,KRW thousand
 2012,20130401001062,notes: trade receivables,loss on disposal of trade receivables (KRW million x 1000),10599000,KRW thousand
-2013,20140407000329,notes: trade receivables,"trade receivables transferred to financial institutions, booked as sales (KRW million x 1000)",1058056000,KRW thousand
+2013,20140407000329,notes: trade receivables,"trade receivables transferred to financial institutions, treated as sales of the receivables and removed from the balance sheet (KRW million x 1000)",1058056000,KRW thousand
 2013,20140407000329,notes: trade receivables,loss on disposal of trade receivables (KRW million x 1000),13279000,KRW thousand
 2012,20130401001062,notes: concentration of operations,sales to the three customers named in the note (KRW million x 1000),643128000,KRW thousand
 2013,20140407000329,notes: concentration of operations,sales to customer A (as labelled in the note),436765065,KRW thousand
