@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: dataset
 title: "A convicted Korean fake-export case: what the audited filings disclosed, and what only customs records could show (Moneual, FY2008-2013)"
-abstract: "National trade statistics cannot pick out one exporter, but Moneual's free audited notes showed that in FY2013 it transferred receivables equal to 92.7% of its 1.14 trillion won revenue to financial institutions, with 89.1% of sales to four customers and 92.3% of purchases from two suppliers. A reproducible read of five public audit filings and UN Comtrade data, and what one case cannot show."
+abstract: "National trade statistics could not pick out Moneual, but its free audited notes showed that in FY2013 it transferred receivables equal to 92.7% of its 1.14 trillion won revenue to financial institutions, with 89.1% of sales to four customers and 92.3% of purchases from two suppliers. A reproducible read of five public audit filings and UN Comtrade data, and what one case cannot show."
 authors:
   - given-names: Jisoo
     family-names: Yi
