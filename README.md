@@ -2,15 +2,15 @@
 
 In FY2013 the Korean exporter Moneual transferred **₩1,058,056 million** of trade receivables to financial
 institutions, **92.7%** of its audited revenue of ₩1,140,985 million, and its audited notes said so. The same notes show
-**89.1%** of sales going to four customers and **92.3%** of purchases coming from two suppliers. The company's fake
+**89.1%** of sales going to four listed customers and **92.3%** of purchases coming from two listed suppliers. The company's fake
 exports were announced by the Korea Customs Service in 2014. This repository shows what the public filings disclosed,
 why national trade statistics cannot pick out the company, and what that does not show.
 
 **Site:** https://pon00050.github.io/kr-export-receivables-case/
 
 - **Findings in five lines:** the [home page](https://pon00050.github.io/kr-export-receivables-case/).
-- **Conditions, not accusations.** It names one company, as the subject of public filings and a reported conviction,
-  and makes no claim about anyone else.
+- **Conditions, not accusations.** It names one company, as the subject of public filings and of a criminal case that
+  ended in a first-instance conviction (reported in the press), and makes no claim about any person or other firm.
 
 ## Check it
 

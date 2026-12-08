@@ -1,34 +1,34 @@
-fiscal_year,receipt_no,location,item,value_krw_thousand
-2009,20100405000321,income statement,product sales (제품매출),161033176
-2009,20100405000321,income statement,merchandise sales (상품매출),2628756
-2008,20100405000321,"income statement, prior-year column",product sales (제품매출),73673228
-2010,20110331002502,income statement,product sales (제품매출),284119161
-2010,20110331002502,income statement,merchandise sales (상품매출),9723103
-2011,20120402000083,income statement,product sales (제품매출),428491288
-2011,20120402000083,income statement,merchandise sales (상품매출),26425696
-2012,20130401001062,income statement,product sales (제품매출),777638624
-2012,20130401001062,income statement,merchandise sales (상품매출),35660970
-2013,20140407000329,income statement,product sales (제품매출),1078649557
-2013,20140407000329,income statement,merchandise sales (상품매출),50645929
-2013,20140407000329,income statement,revenue (매출액),1140984801
-2012,20140407000329,"income statement, prior-year column",revenue (매출액),825132397
-2012,20130401001062,notes: trade receivables,"trade receivables transferred to financial institutions, booked as sales (KRW million x 1000)",746227000
-2012,20130401001062,notes: trade receivables,loss on disposal of trade receivables (KRW million x 1000),10599000
-2013,20140407000329,notes: trade receivables,"trade receivables transferred to financial institutions, booked as sales (KRW million x 1000)",1058056000
-2013,20140407000329,notes: trade receivables,loss on disposal of trade receivables (KRW million x 1000),13279000
-2012,20130401001062,notes: concentration of operations,sales to 3 largest customers (KRW million x 1000),643128000
-2013,20140407000329,notes: concentration of operations,sales to customer A (as labelled in the note),436765065
-2013,20140407000329,notes: concentration of operations,sales to customer B (as labelled in the note),284572771
-2013,20140407000329,notes: concentration of operations,sales to customer C (as labelled in the note),246235228
-2013,20140407000329,notes: concentration of operations,sales to customer D (as labelled in the note),49134197
-2013,20140407000329,notes: concentration of operations,"sales to customers A-D, subtotal stated in the note",1016707261
-2013,20140407000329,notes: concentration of operations,total purchases (총매입액),1021988705
-2013,20140407000329,notes: concentration of operations,purchases from supplier E,726685684
-2013,20140407000329,notes: concentration of operations,purchases from supplier F,216833773
-2012,20140407000329,"notes: concentration of operations, prior-year column",total purchases (총매입액),706900223
-2012,20140407000329,"notes: concentration of operations, prior-year column",purchases from supplier E,646467507
-2009,20100405000321,independent auditor's report,opinion paragraph states the statements are presented fairly (적정하게 표시): 1 = yes,1
-2010,20110331002502,independent auditor's report,opinion paragraph states the statements are presented fairly (적정하게 표시): 1 = yes,1
-2011,20120402000083,independent auditor's report,opinion paragraph states the statements are presented fairly (적정하게 표시): 1 = yes,1
-2012,20130401001062,independent auditor's report,opinion paragraph states the statements are presented fairly (적정하게 표시): 1 = yes,1
-2013,20140407000329,independent auditor's report,opinion paragraph states the statements are presented fairly (적정하게 표시): 1 = yes,1
+fiscal_year,receipt_no,location,item,value_krw_thousand,unit
+2009,20100405000321,"revenue breakdown (제품매출 line, won)",product sales (제품매출),161033176,KRW thousand
+2009,20100405000321,"revenue breakdown (상품매출 line, won)",merchandise sales (상품매출),2628756,KRW thousand
+2008,20100405000321,"revenue breakdown (제품매출 line, won), prior-year column",product sales (제품매출),73673228,KRW thousand
+2010,20110331002502,"revenue breakdown (제품매출 line, won)",product sales (제품매출),284119161,KRW thousand
+2010,20110331002502,"revenue breakdown (상품매출 line, won)",merchandise sales (상품매출),9723103,KRW thousand
+2011,20120402000083,"revenue breakdown (제품매출 line, won)",product sales (제품매출),428491288,KRW thousand
+2011,20120402000083,"revenue breakdown (상품매출 line, won)",merchandise sales (상품매출),26425696,KRW thousand
+2012,20130401001062,"notes: revenue breakdown (제품매출 line, KRW thousand)",product sales (제품매출),777638624,KRW thousand
+2012,20130401001062,"notes: revenue breakdown (상품매출 line, KRW thousand)",merchandise sales (상품매출),35660970,KRW thousand
+2013,20140407000329,"notes: revenue breakdown (제품매출 line, KRW thousand)",product sales (제품매출),1078649557,KRW thousand
+2013,20140407000329,"notes: revenue breakdown (상품매출 line, KRW thousand)",merchandise sales (상품매출),50645929,KRW thousand
+2013,20140407000329,notes: concentration of operations (note 26),revenue (매출액),1140984801,KRW thousand
+2012,20140407000329,"notes: concentration of operations (note 26), prior-year column",revenue (매출액),825132397,KRW thousand
+2012,20130401001062,notes: trade receivables,"trade receivables transferred to financial institutions, booked as sales (KRW million x 1000)",746227000,KRW thousand
+2012,20130401001062,notes: trade receivables,loss on disposal of trade receivables (KRW million x 1000),10599000,KRW thousand
+2013,20140407000329,notes: trade receivables,"trade receivables transferred to financial institutions, booked as sales (KRW million x 1000)",1058056000,KRW thousand
+2013,20140407000329,notes: trade receivables,loss on disposal of trade receivables (KRW million x 1000),13279000,KRW thousand
+2012,20130401001062,notes: concentration of operations,sales to the three customers named in the note (KRW million x 1000),643128000,KRW thousand
+2013,20140407000329,notes: concentration of operations,sales to customer A (as labelled in the note),436765065,KRW thousand
+2013,20140407000329,notes: concentration of operations,sales to customer B (as labelled in the note),284572771,KRW thousand
+2013,20140407000329,notes: concentration of operations,sales to customer C (as labelled in the note),246235228,KRW thousand
+2013,20140407000329,notes: concentration of operations,sales to customer D (as labelled in the note),49134197,KRW thousand
+2013,20140407000329,notes: concentration of operations,"sales to customers A-D, subtotal stated in the note",1016707261,KRW thousand
+2013,20140407000329,notes: concentration of operations,total purchases (총매입액),1021988705,KRW thousand
+2013,20140407000329,notes: concentration of operations,purchases from supplier E,726685684,KRW thousand
+2013,20140407000329,notes: concentration of operations,purchases from supplier F,216833773,KRW thousand
+2012,20140407000329,"notes: concentration of operations, prior-year column",total purchases (총매입액),706900223,KRW thousand
+2012,20140407000329,"notes: concentration of operations, prior-year column",purchases from supplier E,646467507,KRW thousand
+2009,20100405000321,independent auditor's report,opinion paragraph states the statements are presented fairly (적정하게 표시),1,"flag (1 = yes), not an amount"
+2010,20110331002502,independent auditor's report,opinion paragraph states the statements are presented fairly (적정하게 표시),1,"flag (1 = yes), not an amount"
+2011,20120402000083,independent auditor's report,opinion paragraph states the statements are presented fairly (적정하게 표시),1,"flag (1 = yes), not an amount"
+2012,20130401001062,independent auditor's report,opinion paragraph states the statements are presented fairly (적정하게 표시),1,"flag (1 = yes), not an amount"
+2013,20140407000329,independent auditor's report,opinion paragraph states the statements are presented fairly (적정하게 표시),1,"flag (1 = yes), not an amount"

@@ -66,8 +66,8 @@ def arithmetic():
     cases = {
         "receivables transferred / revenue, FY2013": (fig(2013, "trade receivables"), fig(2013, "revenue")),
         "receivables transferred / revenue, FY2012": (fig(2012, "trade receivables"), fig(2012, "revenue")),
-        "4 largest customers / revenue, FY2013": (sum(fig(2013, f"sales to customer {c}") for c in "ABCD"), fig(2013, "revenue")),
-        "2 largest suppliers / purchases, FY2013": (fig(2013, "purchases from supplier E") + fig(2013, "purchases from supplier F"),
+        "customers A-D (as listed in the note) / revenue, FY2013": (sum(fig(2013, f"sales to customer {c}") for c in "ABCD"), fig(2013, "revenue")),
+        "suppliers E-F (as listed in the note) / purchases, FY2013": (fig(2013, "purchases from supplier E") + fig(2013, "purchases from supplier F"),
                                                     fig(2013, "total purchases")),
         "supplier E / purchases, FY2012": (fig(2012, "purchases from supplier E"), fig(2012, "total purchases")),
     }
@@ -134,19 +134,19 @@ def comtrade(cache):
     w = [c("410", "0", "X", "8471", y) for y in Y]
     same("Korea->World HS 8471, lowest year 2010-2014", min(w))
     same("Korea->World HS 8471, highest year 2010-2014", max(w))
-    same("Hong Kong imports from Korea / Korea exports to Hong Kong, HS 8471, 2010", c("344", "410", "M", "8471", 2010) / hk[0], "{:.2f}")
-    same("Hong Kong imports from Korea / Korea exports to Hong Kong, HS 8471, 2014", c("344", "410", "M", "8471", 2014) / hk[-1], "{:.2f}")
     ctl = [c("842", "410", "M", "8471", y) / c("410", "842", "X", "8471", y) for y in Y]
     same("control: US imports from Korea / Korea exports to US, HS 8471, lowest year 2010-2014", min(ctl), "{:.2f}")
     same("control: US imports from Korea / Korea exports to US, HS 8471, highest year 2010-2014", max(ctl), "{:.2f}")
-    check(abs(sum(hk) - sum(c("410", "344", "X", "8471", y) for y in Y)) < 1, "known-answer: the same cells read twice agree")
-    check(all(c("410", "344", "X", "847141", y) < min(hk) for y in Y), "nonsense control: a narrow sub-line never exceeds its heading")
+    check(all(c("410", "344", "X", "8471", y) <= c("410", "0", "X", "8471", y) for y in Y),
+          "coherence: each year, exports to Hong Kong are within exports to the world")
+    check(all(c("410", "344", "X", h, y) <= c("410", "344", "X", "8471", y) for h in ("847150", "847149", "847141") for y in Y),
+          "coherence: each subheading is within its heading, every year")
 
 
 # ------------------------------------------------------------------ 4. OpenDART (optional, needs the reader's own key)
 def dart(key, cache):
     F = rows("dart_figures.csv")
-    pats = {"product sales": r"제품매출 ([\d,]{9,}) ", "revenue": r"매출액 ([\d,]{9,}) ",
+    pats = {"product sales": r"제품매출 ([\d,]{9,}) ", "revenue": r"총 매출액 ([\d,]{9,}) ",
             "trade receivables transferred": r"금융기관에 ([\d,]+)백만원\(전기"}
     units = {"20100405000321": 1000, "20110331002502": 1000, "20120402000083": 1000, "20130401001062": 1, "20140407000329": 1}
     for rno, div in units.items():
